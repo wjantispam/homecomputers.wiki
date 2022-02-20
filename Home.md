@@ -5,6 +5,7 @@ WSL has its own file system so it best to avoid using windows file system within
     sudo apt-get update && sudo apt-get upgrade
     sudo apt install wget
     sudo apt-get install xz-utils # requires to unpack xz files
+    apt-get install bsdmainutils # install `cal` cmd
 
 
 
