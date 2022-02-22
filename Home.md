@@ -4,9 +4,15 @@ WSL has its own file system so it best to avoid using windows file system within
 
     sudo apt-get update && sudo apt-get upgrade
     sudo apt install wget
-    sudo apt-get install xz-utils # requires to unpack xz files
-    apt-get install bsdmainutils # install `cal` cmd
+    sudo apt-get -y install xz-utils # requires to unpack xz files
+    sudo apt-get -y install bsdmainutils # install `cal` cmd
 
+#### Option Tools
+    apt-get install exa # exa is a modern replacement for ls. https://github.com/ogham/exa
+    apt-get install mdp # mdp - A command-line based markdown presentation tool https://github.com/visit1985/mdp
+    apt-get install bat # A cat(1) clone with syntax highlighting and Git integration https://github.com/sharkdp/bat
+    apt-get install ripgrep # ripgrep recursively searches directories for a regex pattern while respecting your gitignore https://github.com/BurntSushi/ripgrep
+    
 
 
 #### Install Python 3.8
