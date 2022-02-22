@@ -7,7 +7,7 @@ WSL has its own file system so it best to avoid using windows file system within
     sudo apt-get -y install xz-utils # requires to unpack xz files
     sudo apt-get -y install bsdmainutils # install `cal` cmd
 
-#### Option Tools
+#### Optional Tools
     apt-get install exa # exa is a modern replacement for ls. https://github.com/ogham/exa
     apt-get install mdp # mdp - A command-line based markdown presentation tool https://github.com/visit1985/mdp
     apt-get install bat # A cat(1) clone with syntax highlighting and Git integration https://github.com/sharkdp/bat
