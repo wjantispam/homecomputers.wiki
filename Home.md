@@ -13,7 +13,17 @@ WSL has its own file system so it best to avoid using windows file system within
     apt-get install bat # A cat(1) clone with syntax highlighting and Git integration https://github.com/sharkdp/bat
     apt-get install ripgrep # ripgrep recursively searches directories for a regex pattern while respecting your gitignore https://github.com/BurntSushi/ripgrep
     
+#### Running MariadDB
+Installation is described in https://www.howtoforge.com/how-to-install-mariadb-on-debian-11/
+Note the following fix for WSL
+    dean@DESKTOP-9P4ULB5:~
+    $ sudo systemctl status mariadb
+    System has not been booted with systemd as init system (PID 1). Can't operate.
+    Failed to connect to bus: Host is down
 
+    dean@DESKTOP-9P4ULB5:~
+    $ sudo service mariadb start
+    Starting MariaDB database server: mariadbd.
 
 #### Install Python 3.8
 https://www.linuxcapable.com/how-to-install-python-3-8-on-debian-11-bullseye/
