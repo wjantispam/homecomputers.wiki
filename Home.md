@@ -16,11 +16,14 @@ WSL has its own file system so it best to avoid using windows file system within
 #### Running MariadDB
 Installation is described in https://www.howtoforge.com/how-to-install-mariadb-on-debian-11/
 Note the following fix for WSL
+    
+    ## Running this will fail in WSL2
     dean@DESKTOP-9P4ULB5:~
     $ sudo systemctl status mariadb
     System has not been booted with systemd as init system (PID 1). Can't operate.
     Failed to connect to bus: Host is down
-
+   
+    ## Use the following to start up
     dean@DESKTOP-9P4ULB5:~
     $ sudo service mariadb start
     Starting MariaDB database server: mariadbd.
